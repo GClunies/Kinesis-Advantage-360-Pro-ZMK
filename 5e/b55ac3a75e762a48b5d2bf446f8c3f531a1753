@@ -1,0 +1,19 @@
+config/adv360.keymap
+  s_46b9538e813b72::t_3a8028775446c7 54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5eb55ac3a75e762a48b5d2bf446f8c3f531a1753",
+  "prompts": {},
+  "sessions": {
+    "s_46b9538e813b72": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "dd0147ab-bb94-4a74-a584-151a682a6a2b",
+        "model": "unknown"
+      },
+      "human_author": "Gregory Clunies <greg.clunies@gmail.com>"
+    }
+  }
+}
