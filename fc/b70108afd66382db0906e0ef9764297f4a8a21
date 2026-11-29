@@ -1,0 +1,53 @@
+.github/workflows/build.yml
+  s_46b9538e813b72::t_074efae072505a 10,34,58,62-117
+CHANGELOG.md
+  s_46b9538e813b72::t_5b74ab09aed355 7-14,21,128-153
+Makefile
+  s_46b9538e813b72::t_c3557774de17eb 15,27
+README.md
+  s_46b9538e813b72::t_4d15467941bfee 7-8
+assets/key-positions.md
+  s_46b9538e813b72::t_ced93bcd71cf51 26
+bin/build.sh
+  s_46b9538e813b72::t_62f302596a3394 10,14,19,23
+bin/get_version.sh
+  s_46b9538e813b72::t_e27302c718cc46 7,52-59,61
+bin/get_version_local.sh
+  s_46b9538e813b72::t_e0fbc080c892ad 1-72
+config/adv360.keymap
+  s_46b9538e813b72::t_d54f76ba9bf0de 6-7,43,54,65,76,80,85-104,106
+config/boards/arm/adv360/adv360-layouts.dtsi
+  s_46b9538e813b72::t_b277978d64263a 1-87
+config/boards/arm/adv360/adv360.dtsi
+  s_46b9538e813b72::t_95680e767a9155 14,17-20,32,36,95
+config/boards/arm/adv360/adv360_left.dts
+  s_46b9538e813b72::t_6a2096deb6b0b4 13
+config/boards/arm/adv360/adv360_left_defconfig
+  s_46b9538e813b72::t_12e61e307b0b9f 74-78
+config/boards/arm/adv360/adv360_right.dts
+  s_46b9538e813b72::t_0690bdc221b382 16,41
+config/boards/arm/adv360/adv360_right_defconfig
+  s_46b9538e813b72::t_7430168e8520af 40
+config/boards/arm/adv360/macros.dtsi
+  s_46b9538e813b72::t_b27436354a63eb 37-225
+config/macros.dtsi
+  s_46b9538e813b72::t_222072279927f0 37-224
+config/west.yml
+  s_46b9538e813b72::t_9341d1e05c0114 10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "fcb70108afd66382db0906e0ef9764297f4a8a21",
+  "prompts": {},
+  "sessions": {
+    "s_46b9538e813b72": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "dd0147ab-bb94-4a74-a584-151a682a6a2b",
+        "model": "unknown"
+      },
+      "human_author": "Gregory Clunies <greg.clunies@gmail.com>"
+    }
+  }
+}
